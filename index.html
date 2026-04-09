@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qo'qon Lokomotiv Deposi</title>
+    <style>
+        /* Sahifa silliq harakatlanishi uchun */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigatsiya Menyusi */
+        nav {
+            background-color: #003366;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ffcc00;
+        }
+
+        /* Asosiy Konteyner */
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Header qismi */
+        .header-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .train-img {
+            width: 100%;
+            max-height: 450px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #003366;
+            margin-top: 20px;
+            font-size: 2.5rem;
+            border-bottom: 4px solid #0056b3;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* Bo'limlar sarlavhasi */
+        h2 {
+            color: #003366;
+            border-left: 5px solid #ffcc00;
+            padding-left: 15px;
+            margin-top: 50px;
+        }
+
+        /* E'lonlar dizayni */
+        .ads-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .ad-card {
+            background: #fff;
+            border: 1px solid #ddd;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+
+        .ad-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .ad-date {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* Aloqa bo'limi */
+        .contact-info {
+            background: #e9ecef;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+    <ul>
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="elonlar.html">E'lonlar</a></li> <li><a href="biz-haqimizda.html">Biz haqimizda</a></li>
+    </ul>
+</nav>
+
+    <div class="container">
+        
+        <section id="home" class="header-section">
+            <img src="O'Z-ELR.png" alt="Qo'qon Lokomotiv Deposi" class="train-img">
+            <br>
+            <h1>QO'QON LOKOMOTIV DEPOSI</h1>
+        </section>
+
+        <section id="elonlar">
+            <h2>So'nggi e'lonlar</h2>
+            <div class="ads-container">
+                <div class="ad-card">
+                    <span class="ad-date">09.04.2026</span>
+                    <h3>Texnik xizmat ko'rsatish</h3>
+                    <p>Teplovozlar sexida modernizatsiya ishlari davom etmoqda. </p>
+                </div>
+                <div class="ad-card">
+                    <span class="ad-date">09.04.2026</span>
+                    <h3>FACE-ID qurilmasi</h3>
+                    <p>Depoga kirishda o'rnatilgan FACE-ID qurilmasidan doimiy foydalanish talab qilinadi.</p>
+                </div>
+                <div class="ad-card">
+                    <span class="ad-date">07.04.2026</span>
+                    <h3>O'quv kursi</h3>
+                    <p>Mashinist yordamchilari uchun malaka oshirish kurslari ochilmoqda.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="haqimizda">
+            <h2>Biz haqimizda</h2>
+            <p>
+                Qo'qon lokomotiv deposi Farg'ona vodiysidagi eng yirik temir yo'l korxonalaridan biri hisoblanadi. 
+                Bizning asosiy vazifamiz lokomotivlarga yuqori sifatli texnik xizmat ko'rsatish va 
+                poyezdlar harakati xavfsizligini ta'minlashdir. Depo zamonaviy us
